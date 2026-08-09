@@ -4,7 +4,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F77CFF&center=true&vCenter=true&width=500&height=50&lines=Frontend+Developer+%F0%9F%8E%80;Building+cool+projects+%F0%9F%9A%80;Lover+of+Tech+and+Creativity+%E2%9C%A8" alt="Typing SVG">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F77CFF&center=true&vCenter=true&width=500&height=50&lines=Fullstack+Developer+%F0%9F%8E%80;Building+cool+projects+%F0%9F%9A%80;Lover+of+Tech+and+Creativity+%E2%9C%A8" alt="Typing SVG">
 </p>
 
 ---
@@ -15,13 +15,6 @@
 -  Bringing life to web and mobile applications with creative designs
 -  Loves matcha, good music, and cool tech tools  
 
----
-
-### **GitHub Stats**
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lanroo&theme=tokyonight&show_icons=true&hide_border=false&count_private=true" />
-</p>
 
 ---
 
