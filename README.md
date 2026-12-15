@@ -1,36 +1,54 @@
-<h1 align="center">
-  <img src="https://c.tenor.com/P5DB2iGAecsAAAAj/peach-cat.gif" width="80">
-  <br>Hey there! I'm Lanna!✨
-</h1>
+# Lanna
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F77CFF&center=true&vCenter=true&width=500&height=50&lines=Fullstack+Developer+%F0%9F%8E%80;Building+cool+projects+%F0%9F%9A%80;Lover+of+Tech+and+Creativity+%E2%9C%A8" alt="Typing SVG">
+**Software Engineer — full-stack (Java/Spring + TypeScript/React) & Applied AI**  
+Founder at [Deevoy](https://deevoy.com)
+
+I build production software end to end: multi-tenant SaaS, backend architectures, AI-powered products and developer tools. Currently building **Prevora Gard** and the products of the **Deevoy** studio.
+
+---
+
+## What I'm building
+
+### Prevora Gard
+Multi-tenant SaaS for occupational health and safety (SST) management — employee records, trainings, digital certificates, document signing, alerts, billing and platform administration.
+
+**Stack:** Java 17 · Spring Boot 3 · PostgreSQL · Flyway · Angular 17 · Docker · Traefik  
+**Product:** [prevoresafe.com](https://prevoresafe.com)
+
+### Deevoy
+Software, automation and applied AI studio for companies: [deevoy.com](https://deevoy.com)
+
+- **[Sendly](https://sendly.deevoy.com/)** — send files, folders, texts and links between devices or to other people; recipients don't need an account.
+- **[EasyConversor](https://easyconversor.deevoy.com/)** — convert PDF to Word, Word to PDF and merge multiple PDFs into one file.
+- **[Extrator](https://extrator.deevoy.com/)** — turn videos into transcriptions, summaries and study material.
+- **[IA3D](https://ia3d.deevoy.com/)** — create 3D models from images or text descriptions.
+
+### REXO
+**[github.com/lanroo/rexo](https://github.com/lanroo/rexo)** — experimental, capability-first runtime for building reusable AI systems: models, tools, workflows, budgets and quality gates treated as governed infrastructure. Apache-2.0.
+
+---
+
+## Tech stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,ts,react,angular,nodejs,python,docker,linux,git" />
 </p>
 
----
-
-### **About Me**
--  Passionate about technology
--  Fullstack and AI 
--  Bringing life to web and mobile applications with creative designs
--  Loves matcha, good music, and cool tech tools  
-
+**Backend & architecture:** Java, Spring Boot, REST APIs, JWT/RBAC, PostgreSQL, Flyway, multi-tenancy  
+**Frontend:** TypeScript, Angular, React, Next.js, Vue  
+**AI & automation:** Python, LLM integrations, RAG, agents and orchestration  
+**Infra & tooling:** Docker, Traefik, Linux, Git, CI/CD
 
 ---
 
-### 💻 **Technologies I'm Developing**  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vue,nodejs,nextjs,swift,python,flutter" />
+## Other projects
 
-
-</p>
-
----
-
-### 🎮 **Fun Facts**
-💡 I’m a **night owl coder** — My best ideas come at 3 AM! 🌙  
-🎶 Coding while listening to **lo-fi beats** = productivity boost!  
+- **[Workbase](https://github.com/lanroo/workbase)** — team, company, contract, task and report management SPA (React + TypeScript, GraphQL, JWT authentication, role-based access).
+- **[SafeShield-AI](https://github.com/lanroo/SafeShield-AI)** — AI-powered cybersecurity SaaS prototype for small and medium companies.
+- **[Whisly](https://github.com/lanroo/whisly)** — product experiments and prototypes.
 
 ---
 
-😺 **Thanks for stopping by! Feel free to check out my repos and connect with me!** 
+## Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/yladacs/) · [Deevoy](https://deevoy.com) · [Instagram @deevoytec](https://www.instagram.com/deevoytec/)
