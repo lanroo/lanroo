@@ -26,6 +26,9 @@ Software, automation and applied AI studio for companies: [deevoy.com](https://d
 ### REXO
 **[github.com/lanroo/rexo](https://github.com/lanroo/rexo)** — experimental, capability-first runtime for building reusable AI systems: models, tools, workflows, budgets and quality gates treated as governed infrastructure. Apache-2.0.
 
+### Kevin
+**[chatbotkevin.online](https://chatbotkevin.online/)** — AI customer service SaaS: a chatbot that learns the business knowledge base (RAG), answers customers on website, WhatsApp, Instagram and email 24/7, and hands off to humans when needed.
+
 ---
 
 ## Tech stack
