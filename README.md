@@ -29,6 +29,9 @@ Software, automation and applied AI studio for companies: [deevoy.com](https://d
 ### Kevin
 **[chatbotkevin.online](https://chatbotkevin.online/)** — AI customer service SaaS: a chatbot that learns the business knowledge base (RAG), answers customers on website, WhatsApp, Instagram and email 24/7, and hands off to humans when needed.
 
+### Pop Galiz
+**[popgaliz.com](https://www.popgaliz.com/)** — handcrafted collectibles e-commerce platform: catalog, custom-made items, customer account with authentication and order management.
+
 ---
 
 ## Tech stack
