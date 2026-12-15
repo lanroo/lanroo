@@ -13,7 +13,7 @@ I build production software end to end: multi-tenant SaaS, backend architectures
 Multi-tenant SaaS for occupational health and safety (SST) management — employee records, trainings, digital certificates, document signing, alerts, billing and platform administration.
 
 **Stack:** Java 17 · Spring Boot 3 · PostgreSQL · Flyway · Angular 17 · Docker · Traefik  
-**Product:** [prevoresafe.com](https://prevoresafe.com)
+**Product:** [prevoresafe.com](https://prevoresafe.com) · **Case study:** [github.com/lanroo/prevora-gard](https://github.com/lanroo/prevora-gard)
 
 ### Deevoy
 Software, automation and applied AI studio for companies: [deevoy.com](https://deevoy.com)
